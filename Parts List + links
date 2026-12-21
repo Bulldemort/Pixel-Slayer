@@ -1,0 +1,26 @@
+                Pixel Slayer Parts List
+
+x1 Arduino Uno
+x1 Arduino Breadboard Power Supply
+x1 LCD Screen
+x1 DF Miniplayer
+x1 Speaker
+x5 Button 
+x1 Resistor
+x9 9-long Addressable LED Strips
+x2 Small or x1 Med-Large PCB
+~5 sqft ⅛” Plywood 
+
+This is the kit we used for the majority of the parts on the list provided:
+https://www.amazon.com/ELEGOO-Complete-Compatible-Components-Organized/dp/B01CZTLHGE/ref=sr_1_1?crid=1EQEFUVMUVGJU&dib=eyJ2IjoiMSJ9.-TMWe7jTY1L2k9FBx9xn4zlB5p_yloNjYNbmYxDNQDqfJLNSKeAKlL4zK5pgImrpZWTcz66FITGuPax7YObnNccNgAgmCCSvQmeMT_AlliXSF2CmgPWth-OKb-d9ulWYIuDyieJvQHz_6cT7FmaIEMNKQYyspcDX82W0HbqeCSpOY3NJR4kLRoFmCAnMm5KBKYnrZEzhLUIpDaI5dHRVbRNxwctF0BaK1rL4CUbNO6A.Vjs-0nw4iVSQGiwk-nqRMXkDHy6H0d4y8YkjeeEyrPg&dib_tag=se&keywords=arduino%2Buno%2Bkit&qid=1797895637&sprefix=arduino%2Buno%2Bkit%2Caps%2C115&sr=8-1&th=1
+The buttons we used that fit the cad model
+https://www.amazon.com/EG-STARTS-Illuminated-Compatible-Consoles/dp/B071L5QBSX/ref=sr_1_3?crid=2MPCB9KCP0OVN&dib=eyJ2IjoiMSJ9._67s1Zik156h7Phu2TVg1ZfdzFB-nJgSp9eohGfCluMHLyl6za1b2g8EICr8hqFN1WuhrIy2Nd-orDcJP2Tsu4svA5njxLmacfsZz9EFAYe1ar5gCMRVs9fYLePmcgkXH51v9UwZ7AEUW_DNI2AalcSpi2rnJPEPDeM7Ux8Y_EZ2qGUTXPPUJat0x59e3e_mPdsAW_1D_1uOZW4YngiNTUThyMyp9HskF69VcF_MlK4.iT3dJURR9L41TvdN1xkGo7lC_JOY8blu_xmCCKl84ng&dib_tag=se&keywords=square+led+buttons&qid=1797896127&sprefix=square+led+buttons%2Caps%2C154&sr=8-3
+DF mini player
+https://www.amazon.com/WWZMDiB-YX5200-DFPlayer-Supporting-Arduino/dp/B0CH2WZT5Q/ref=sr_1_4?crid=P9SOHTCZ0805&dib=eyJ2IjoiMSJ9.IeILjxJzk-x5hYGixHiDKnHiy-PEy8H22p8iZstWmL2EsbvdkpImo3_LV5xEFNTonP-4ujSchGrDG-q3MEKq1c1RwzJgffeNnLUNFHC2xYeFbQdv24RTk5_WPkqvGSUI3GOBJjm4oABhNFguRq5v-o27Jk57AOfGAt8htiagMbrG4bYXnuMR1N5A66ngk_5Srs3OHh9gPzNJTdWqfdnJf1DH9_-pGI9DUgLHXzHBA9I.uCNAU94Q6itkN5Az6xg4YbrNAa8Br91EAK2hAOZxolA&dib_tag=se&keywords=DF+mini+player&qid=1797896167&sprefix=df+mini+playe%2Caps%2C119&sr=8-4
+Speakers 
+https://www.amazon.com/DWEII-Loundspeaker-Compatible-Motherboard-Electronic/dp/B0CX13DQ46/ref=sr_1_4?crid=33V0VPV7ZQA41&dib=eyJ2IjoiMSJ9._jwWRYyLqmJvC0y6iQ52vSLfLNmcPNu-Yff3AVdJNGLmkl0VLOVo5eLb-kCQCcGWJRbcBYdunsE4Fh1WkjN9sCL73ss_XKVbHn8Xfw9LmjbDTL7h1LqKFtsMY7Y2EweSvvRzY2WdlpJaI2l8kXuwpZOQ3OXhuoFnQlnHIyyBF44qDW8E4Euz0Uv-BIUWt4b2DG4JzUnMZQelfnR3wo_aPNpXYg4oWUwr5yURjnZDuUc.yCUpck8ZkW9O_k9AhVdtDRt3XOYH0ohl88T94_wYB0c&dib_tag=se&keywords=arduino%2Buno%2Bspeaker&qid=1797896247&sprefix=arduino%2Buno%2Bspeaker%2Caps%2C107&sr=8-4&th=1
+PCB (any will do if you already have some; there is no need to buy this)
+https://www.amazon.com/ALLECIN-Prototype-Connector-Terminal-Soldering/dp/B0CKZ7GFSK/ref=sr_1_1_sspa?crid=13PLQ8UWAPIYR&dib=eyJ2IjoiMSJ9.FPDVUs4HOgNXdui7sk7F5_xWM9bN3mB_8bd6bf0zvPeN_WvqC8utK51ufF-CYN3CZ7KaI35nUib5VKS8njEiPtJ-1O0lz_-gtsJTB2Qj94Mvp3PppLEnG0mnoyTEmuVUEfC55v1QSyFQ9HQbCLLOZ6Y1WdEU5qD5KeUREZPCkO9Nb4enXkJMMdJt-5GN3T0niMvudXzkrVc1Wu2Ph_SHgxdQPoORCO4WqfQL3MPx8Gw.sg5civA4X4ahzzZe5DN2H8bEnGk0Oj9b3D4Xfv3b1f8&dib_tag=se&keywords=pcb&qid=1797896284&sprefix=pcb%2Caps%2C136&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
+These are the LEDs we used (Olivia, fix this; these aren't right; if you can look back and find the exact kind and find a link that would be great)
+https://www.amazon.com/SEZO-Individually-Addressable-Programmable-Non-Waterproof/dp/B097BWJGYK/ref=sr_1_1_sspa?crid=1KKLNJQ8IVF9N&dib=eyJ2IjoiMSJ9.Jc-jakVGMBZxtmkAZlxvORlpGg333LJ0W4FXwjRiIfRQi22Tcm5GvXCiwFLuSFKnFw0nVcS2eqDJJZX_3vvhQa6ExCYHwCFr2Y_rDTc1H4h6iVLR46FIEjLotKG84tqUr8Bxd7r3dA2hXWDWWKulMEs6nXe4H0dRIwaFL937o8Q86LXPaE9sJ3KXKT6bMaVr_OCwd6ig-ZjNUdY0LWmSh8Xv6LHGUGfyXQnNCEXXbIbrdWay6JANkvGS2ZnTR0DFWflu36UjBichYmeGW8p8dBsUEVg06kuuLk-IogTrSWo.PF25NwIxc7m2py0IdvWyZsZ8QUhfLAW3TBigGW-hEWg&dib_tag=se&keywords=WS2812B&qid=1797896486&sprefix=ws2812b%2Caps%2C132&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
