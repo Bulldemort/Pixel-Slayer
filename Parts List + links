@@ -6,14 +6,18 @@ x1 LCD Screen
 x1 DF Miniplayer
 x1 Speaker
 x5 Button 
-x1 Resistor
+x1 Resistor 200 Ohm
 x9 9-long Addressable LED Strips
 x2 Small or x1 Med-Large PCB
 ~5 sqft ⅛” Plywood 
 
-This is the kit we used for the majority of the parts on the list provided:
+The links are all Amazon for ease of use; however, these parts can be found for significantly cheaper on other sites with a little bit of digging.
+
+The links provided are more than enough to make one; a lot of the things on the list are bulk packs, so you wouldn't need to order each thing once for each machine; you will have leftovers.
+
+This is the kit we used for the majority of the parts on the list provided; it is likely cheaper to buy the parts individually; this is just what we had available to us. 
 https://www.amazon.com/ELEGOO-Complete-Compatible-Components-Organized/dp/B01CZTLHGE/ref=sr_1_1?crid=1EQEFUVMUVGJU&dib=eyJ2IjoiMSJ9.-TMWe7jTY1L2k9FBx9xn4zlB5p_yloNjYNbmYxDNQDqfJLNSKeAKlL4zK5pgImrpZWTcz66FITGuPax7YObnNccNgAgmCCSvQmeMT_AlliXSF2CmgPWth-OKb-d9ulWYIuDyieJvQHz_6cT7FmaIEMNKQYyspcDX82W0HbqeCSpOY3NJR4kLRoFmCAnMm5KBKYnrZEzhLUIpDaI5dHRVbRNxwctF0BaK1rL4CUbNO6A.Vjs-0nw4iVSQGiwk-nqRMXkDHy6H0d4y8YkjeeEyrPg&dib_tag=se&keywords=arduino%2Buno%2Bkit&qid=1797895637&sprefix=arduino%2Buno%2Bkit%2Caps%2C115&sr=8-1&th=1
-The buttons we used that fit the cad model
+The buttons we used that fit the CAD model
 https://www.amazon.com/EG-STARTS-Illuminated-Compatible-Consoles/dp/B071L5QBSX/ref=sr_1_3?crid=2MPCB9KCP0OVN&dib=eyJ2IjoiMSJ9._67s1Zik156h7Phu2TVg1ZfdzFB-nJgSp9eohGfCluMHLyl6za1b2g8EICr8hqFN1WuhrIy2Nd-orDcJP2Tsu4svA5njxLmacfsZz9EFAYe1ar5gCMRVs9fYLePmcgkXH51v9UwZ7AEUW_DNI2AalcSpi2rnJPEPDeM7Ux8Y_EZ2qGUTXPPUJat0x59e3e_mPdsAW_1D_1uOZW4YngiNTUThyMyp9HskF69VcF_MlK4.iT3dJURR9L41TvdN1xkGo7lC_JOY8blu_xmCCKl84ng&dib_tag=se&keywords=square+led+buttons&qid=1797896127&sprefix=square+led+buttons%2Caps%2C154&sr=8-3
 DF mini player
 https://www.amazon.com/WWZMDiB-YX5200-DFPlayer-Supporting-Arduino/dp/B0CH2WZT5Q/ref=sr_1_4?crid=P9SOHTCZ0805&dib=eyJ2IjoiMSJ9.IeILjxJzk-x5hYGixHiDKnHiy-PEy8H22p8iZstWmL2EsbvdkpImo3_LV5xEFNTonP-4ujSchGrDG-q3MEKq1c1RwzJgffeNnLUNFHC2xYeFbQdv24RTk5_WPkqvGSUI3GOBJjm4oABhNFguRq5v-o27Jk57AOfGAt8htiagMbrG4bYXnuMR1N5A66ngk_5Srs3OHh9gPzNJTdWqfdnJf1DH9_-pGI9DUgLHXzHBA9I.uCNAU94Q6itkN5Az6xg4YbrNAa8Br91EAK2hAOZxolA&dib_tag=se&keywords=DF+mini+player&qid=1797896167&sprefix=df+mini+playe%2Caps%2C119&sr=8-4
